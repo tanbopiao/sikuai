@@ -13,3 +13,6 @@ def audit(ledger: Dict[str, float], reality: Dict[str, float]) -> Dict[str, Any]
             mismatches[k] = {"book": book, "real": real, "diff": round(real - book, 9)}
     return {"matched": len(keys) - len(mismatches), "mismatches": mismatches,
             "clean": not mismatches}
+
+DISPATCH = {"audit": audit}
+TOOLS_META = {"audit": {"desc": "司会账实核对", "schema": {"type": "object", "properties": {"ledger": {"type": "object"}, "reality": {"type": "object"}}, "required": ["ledger", "reality"]}}}
