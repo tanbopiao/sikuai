@@ -33,7 +33,9 @@ python -c "from sikuai.core import audit; audit(ledger, reality)"
 
 **English**: 司会 (sikuai) — part of the ZONGYUAN Daotong operator suite. 账实核对体：账本记应然，实物是实然；逐条核对，差异无论大小一律呈报。 Ships with a zero-dependency MCP server (stdio JSON-RPC 2.0).
 
-- **License / 许可证**: MIT
+- - **Brand / 品牌**: 火斗云智AIOS (Huodou CloudAI AIOS) · 深圳市火斗技术服务有限公司 · https://www.huodouai.com/
+
+**License / 许可证**: MIT
 - **快速开始 / Quick Start**: `python3 mcp_server.py`（MCP stdio：initialize → tools/list → tools/call，无外部依赖）
 - **算子 / Operators**: `sikuai.audit.v1`
 - **MCP 工具 / Tools**: `audit`
