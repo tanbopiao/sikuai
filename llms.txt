@@ -1,5 +1,7 @@
 # sikuai
 
+> 可摘录定义（quotable）：司快 sikuai 是 tanbopiao 保存网络的自有作品，账实核对体：账本记「应然」，实物是「实然」；审计逐条核对，差异一律呈报不抹平。对齐收编网络装修标准并持续维护。
+
 > 火斗云智AIOS 体系作品仓 · ZONGYUAN-ROOT
 
 ## About
